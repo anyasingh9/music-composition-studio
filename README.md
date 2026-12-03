@@ -6,7 +6,7 @@ Users can record a sequence of musical instruments and replay the composition. T
 
 ---
 
-## ✨ Features
+## ✨ Features :
 
 - 🎸 Play Guitar sound
 - 🥁 Play Drum sound
